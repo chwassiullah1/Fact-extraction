@@ -145,47 +145,6 @@ Once running, access:
 
 ---
 
-## Deployment
-
-### Deploy to Render (Free Tier)
-
-1. **Create Render account:** https://render.com
-2. **New Web Service → Connect Git repository**
-3. **Render auto-detects configuration from `render.yaml`**
-4. **Click "Create Web Service"**
-
-The system will automatically:
-- Install dependencies from `requirements.txt`
-- Start the FastAPI server on the assigned port
-- Provide a live URL (e.g., `https://ai03-fact-extraction.onrender.com`)
-
-### Deploy to Railway (Alternative)
-
-```bash
-# Install Railway CLI
-npm i -g @railway/cli
-
-# Login and initialize
-railway login
-railway init
-
-# Deploy
-railway up
-```
-
-### Deploy to Fly.io (Alternative)
-
-```bash
-# Install Fly CLI
-# See: https://fly.io/docs/hands-on/install-flyctl/
-
-# Launch app
-fly launch
-
-# Deploy
-fly deploy
-```
-
 ### Environment Variables
 
 No environment variables are required. The system is self-contained.
@@ -196,11 +155,6 @@ Optional configuration:
 
 ---
 
-## API Contract
-
-### Core Extraction Endpoint
-
-**POST /api/extract**
 
 Extract facts from raw content.
 
@@ -642,11 +596,6 @@ For issues or questions:
 
 ---
 
-## License
-
-This system was developed as a technical verification task for the AI Engineer role (AI-IC-1).
-
----
 
 ## Verification Checklist
 
